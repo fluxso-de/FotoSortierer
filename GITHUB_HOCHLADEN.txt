@@ -1,0 +1,34 @@
+So kommt dieses Projekt auf GitHub
+=================================
+
+Dieser Ordner enthält den Quellcode, die Tests und die Daten für ASTAP,
+OpenNGC und D80. Er ist wegen der Sterndaten etwa 1,3 GB groß und enthält
+rund 1.500 Dateien. Keine persönlichen Fotos sind enthalten.
+
+Empfohlen: GitHub Desktop
+------------------------
+1. GitHub Desktop installieren und dort bei GitHub anmelden.
+2. Das bereits vorhandene Repository fluxso-de/FotoSortierer mit
+   "File > Clone repository" auf den Computer klonen.
+3. Den Inhalt dieses Ordners "git" in den geklonten Repository-Ordner
+   kopieren, nicht den Ordner "git" selbst. Die vorhandene README.md
+   dabei durch die neue README.md ersetzen.
+4. In GitHub Desktop die Änderungen prüfen, eine Beschreibung für den
+   Commit eingeben und "Commit to ..." wählen. Anschließend "Push origin"
+   wählen. Der erste Upload ist groß und kann länger dauern.
+
+GitHub begrenzt den Upload im Browser auf 100 Dateien gleichzeitig.
+Mit GitHub Desktop kann der gesamte Ordner in einem Commit übertragen werden.
+Keine virtuelle Umgebung (.venv), Build-Ausgaben (build/dist) oder
+persönlichen Fotos ins Repository hochladen.
+
+Setup separat veröffentlichen
+----------------------------
+Die große Datei D:\Fotocheck\Setup.exe gehört NICHT in den Quellcode-Ordner.
+Auf GitHub im Repository "Releases > Draft a new release" wählen, den Tag
+v1.3.0 erstellen, D:\Fotocheck\Setup.exe als Release-Datei hochladen und
+das Release veröffentlichen. Der Dateiname muss genau Setup.exe sein.
+
+Danach kann die Updateprüfung das Release finden. Für spätere Updates muss
+die neue Versionsnummer höher sein als die bereits installierte Version.
+Das Setup ist nicht digital signiert.

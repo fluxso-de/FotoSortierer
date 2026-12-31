@@ -1,0 +1,37 @@
+FotoSortierer: Hinweise
+
+Start: FotoSortierer_OpenNGC.exe im vollständigen Programmordner öffnen.
+Quelle und Ziel wählen und Start drücken. Die Originaldateien bleiben erhalten.
+Der FotoSortierer kann nur einmal gleichzeitig gestartet werden.
+Mit "Nach Updates suchen" prüft das Programm die öffentlichen GitHub-Releases.
+Das Herunterladen und Starten eines Setups erfordert jeweils eine Bestätigung.
+Bei Updates werden vorhandene Programmdateien nur bei unterschiedlichem Inhalt
+ersetzt; die Erstinstallation richtet alle benötigten Dateien ein.
+Abbrechen beendet den Lauf nach dem aktuellen Arbeitsschritt; bereits kopierte
+Dateien bleiben im Ziel. Bei ASTAP oder Modell-Downloads kann das länger dauern.
+Beim ersten Start benötigt das CLIP-KI-Modell ggf. einen Internet-Download.
+Die Astro-Erkennung selbst läuft lokal; Fotos werden nicht hochgeladen.
+
+Im Duplikatdialog überspringt "Ordner überspringen" weitere identische
+Dateien aus demselben Quellordner für diesen Durchlauf. Andere Dateien und
+Unterordner werden weiterhin einzeln verarbeitet; Originale bleiben erhalten.
+Der Haken "Identische Duplikate automatisch überspringen" gilt dagegen für
+alle Quellordner dieses Durchlaufs, einschließlich RAW und FITS.
+
+JPG und zugehörige RAW- oder FITS-Dateien mit gleichem Dateistamm werden
+parallel einsortiert. FITS ohne JPG werden selbst auf Sternfelder geprüft.
+Astro-Vorschläge immer kontrollieren: Katalogtreffer liegen nur im Bildfeld
+und müssen nicht das eigentliche Motiv sein. Auch vorhandene FITS-Koordinaten
+können falsch sein. Bei unlösbaren Sternfeldern das Motiv selbst eingeben
+oder Unbekannt wählen. ASTAP benötigt mitunter mehrere Minuten pro Bild und
+eignet sich nicht für alle Bildfelder, insbesondere Sonne und Planeten.
+
+OpenNGC von Mattia Verga: https://github.com/mattiaverga/OpenNGC
+Lizenz CC BY-SA 4.0; Originaldaten, README und Lizenz befinden sich unter
+_internal\OpenNGC\OpenNGC-master.
+
+ASTAP von Han Kleijn: https://github.com/han-k59/astap
+Lizenz MPL 2.0; Quellcode siehe diese Adresse. Lizenzdatei und Datenbank-
+Hinweise befinden sich unter _internal\tools\astap.
+Die D80-Sterndaten basieren auf ESA/Gaia/DPAC; weitere Angaben stehen in
+der Datei "acknowledgement of databases.txt" im selben Ordner.
